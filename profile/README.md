@@ -22,7 +22,7 @@
 
 ## About Boardtape
 
-**Boardtape** is an open-source project building a self-hosted archive and ingestion pipeline for live performance audio—built for DJ sets, concerts, festival streams, and radio sessions.
+**Boardtape** is an open-source project building toward a self-hosted archive and ingestion pipeline for live performance audio—built for DJ sets, concerts, festival streams, and radio sessions.
 
 ### Planned for v0.1
 
