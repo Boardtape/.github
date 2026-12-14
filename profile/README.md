@@ -22,16 +22,11 @@
 
 ## About Boardtape
 
-**Boardtape** is an open-source, self-hosted archive and ingestion pipeline for live performance audio—built for DJ sets, concerts, festival streams, and radio sessions.
+**Boardtape** is an open-source project building the archive and ingestion pipeline for live performance audio—built for DJ sets, concerts, festival streams, and radio sessions. Nothing here is usable end to end yet.
 
-Instead of leaving multi-hour sets trapped in opaque, untagged files, Boardtape turns raw captures and existing libraries into structured, portable archives with embedded chapter markers, `.cue` sheets, rich metadata tags, and cover artwork—ready for local media servers and offline players.
+### Planned for v0.1
 
-### Core Capabilities
-
-* **Structured Ingest & Import:** Capture live sets or import existing local directories (`import-dir`) with deterministic file organization and safe atomic writes.
-* **Tracklists, Chapters & CUE Sheets:** Pair recordings with setlists—including browser-initiated tracklist handoffs—to generate embedded audio chapters and standard `.cue` files.
-* **Homelab & Zero-Docker Deployment:** Run via `docker compose up` (`amd64` / `arm64`) on your home server or locally on macOS, Linux, and Windows via `uv tool install boardtape` and `boardtape serve`.
-* **Extensible Plugin Architecture:** Extend sources, setlist providers, storage targets, and player integrations through the typed **`boardtape-sdk`**.
+* `import-dir`, setlists, chapters, `CUE`, browser handoff, tags, artwork, and publishing.
 
 ---
 
@@ -40,21 +35,11 @@ Instead of leaving multi-hour sets trapped in opaque, untagged files, Boardtape 
 | Repository | Description | License |
 | :--- | :--- | :--- |
 | **[`boardtape/boardtape`](https://github.com/boardtape/boardtape)** | Core self-hosted engine, CLI, FastAPI server, embedded Web UI, and `boardtape-sdk` | `AGPL-3.0-or-later` |
-| **[`boardtape/boardtape-site`](https://github.com/boardtape/boardtape-site)** | Static marketing site and project overview deployed at [boardtape.org](https://boardtape.org) | `MIT` / Public |
-| **[`boardtape/.github`](https://github.com/boardtape/.github)** | Organization profile, community health files, and shared repository templates | `CC0-1.0` |
-
-*(Update the marketing repo link above if you named it `www` or `site`.)*
+| **[`boardtape/boardtape.org`](https://github.com/boardtape/boardtape.org)** | Static marketing site and project overview deployed at [boardtape.org](https://boardtape.org) | `MIT` / Public |
+| **[`boardtape/.github`](https://github.com/boardtape/.github)** | Organization profile | No license |
 
 ---
 
-## Quick Start
+## Status
 
-Boardtape is currently in active early development (`v0.1` foundation). Once published, you can run it locally without Docker or deploy it on your homelab:
-
-```bash
-# Option 1: Zero-Docker local install
-uv tool install boardtape
-boardtape serve
-
-# Option 2: Homelab container stack
-docker compose up -d
+Boardtape is currently in Phase 0 (bootstrap). Nothing is usable end to end yet. Docker Compose images currently serve only a health check and a placeholder page. The plugin SDK is 0.x and unstable. See the [Run with Docker Compose](https://github.com/boardtape/boardtape#run-with-docker-compose) section in the core repository for the current Phase 0 deployment scaffold.
