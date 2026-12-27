@@ -1,8 +1,6 @@
-<div align="center">
-  <a href="https://boardtape.org">
-    <img src="./readme-hero.png" alt="Boardtape: a pixel-art cassette between audio waveforms, above the tagline &quot;Own your live sets. Not nameless MP3s.&quot;" width="100%" />
-  </a>
+[![Boardtape: a pixel-art cassette between audio waveforms, above the tagline "Own your live sets. Not nameless MP3s."](https://raw.githubusercontent.com/Boardtape/.github/main/profile/readme-hero.png)](https://boardtape.org)
 
+<div align="center">
   <p>
     <a href="https://boardtape.org"><strong>Website</strong></a> ·
     <a href="https://docs.boardtape.org"><strong>Documentation</strong></a> ·
