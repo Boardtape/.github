@@ -1,45 +1,51 @@
 <div align="center">
   <a href="https://boardtape.org">
-    <img src="./readme-hero.png" alt="Boardtape — Own your live sets. Not nameless MP3s." width="100%" />
+    <img src="./readme-hero.png" alt="Boardtape: a pixel-art cassette between audio waveforms, above the tagline &quot;Own your live sets. Not nameless MP3s.&quot;" width="100%" />
   </a>
 
   <p>
     <a href="https://boardtape.org"><strong>Website</strong></a> ·
-    <a href="https://github.com/boardtape/boardtape"><strong>Core Engine</strong></a> ·
-    <a href="https://github.com/boardtape/boardtape/tree/main/docs"><strong>Documentation</strong></a> ·
-    <a href="https://github.com/boardtape/boardtape/discussions"><strong>Discussions</strong></a>
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/License-AGPL--3.0--or--later-1B55DA?style=flat-square" alt="License: AGPL-3.0-or-later" />
-    <img src="https://img.shields.io/badge/Python-3.12%2B-12150B?style=flat-square" alt="Python 3.12+" />
-    <img src="https://img.shields.io/badge/Self--Hosted-Docker%20%7C%20Local-12150B?style=flat-square" alt="Self-Hosted: Docker or Local" />
-    <img src="https://img.shields.io/badge/Status-Active%20Development-1B55DA?style=flat-square" alt="Status: Active Development" />
+    <a href="https://docs.boardtape.org"><strong>Documentation</strong></a> ·
+    <a href="https://github.com/Boardtape/boardtape"><strong>Source</strong></a> ·
+    <a href="https://github.com/Boardtape/boardtape/discussions"><strong>Discussions</strong></a>
   </p>
 </div>
 
----
+**Boardtape** is an open-source, self-hosted archive for live performances: DJ sets, concerts, festival streams and radio sessions.
 
-## About Boardtape
-
-**Boardtape** is an open-source project building the archive and ingestion pipeline for live performance audio—built for DJ sets, concerts, festival streams, and radio sessions. Nothing here is usable end to end yet.
-
-### Planned for v0.1
-
-* `import-dir`, setlists, chapters, `CUE`, browser handoff, tags, artwork, and publishing.
-
----
-
-## Repositories
-
-| Repository | Description | License |
-| :--- | :--- | :--- |
-| **[`boardtape/boardtape`](https://github.com/boardtape/boardtape)** | Core self-hosted engine, CLI, FastAPI server, embedded Web UI, and `boardtape-sdk` | `AGPL-3.0-or-later` |
-| **[`boardtape/boardtape.org`](https://github.com/boardtape/boardtape.org)** | Static marketing site and project overview deployed at [boardtape.org](https://boardtape.org) | `MIT` / Public |
-| **[`boardtape/.github`](https://github.com/boardtape/.github)** | Organization profile | No license |
-
----
+- **Ingest** recordings from YouTube, one at a time or by subscribing to a playlist or channel, or import `.m4a` files that yt-dlp has downloaded.
+- **Add chapters** from the recording itself, a CUE file, or a 1001tracklists page through a bookmarklet, and correct them in the chapter editor.
+- **Publish** tagged `.m4a` files with embedded chapters, a `.cue` file and cover art to your own library folder.
+- **Notify** Music Assistant, or any service that takes a webhook, when the library changes.
 
 ## Status
 
-Boardtape is currently in Phase 0 (bootstrap). Nothing is usable end to end yet. Docker Compose images currently serve only a health check and a placeholder page. The plugin SDK is 0.x and unstable. See the [Run with Docker Compose](https://github.com/boardtape/boardtape#run-with-docker-compose) section in the core repository for the current Phase 0 deployment scaffold.
+**Boardtape is a pre-release: for testing on a network you trust, not yet for real use.** The plugin SDK is unstable, so don't build plugins against it yet. The [core README](https://github.com/Boardtape/boardtape#readme) names the current version, and the [changelog](https://github.com/Boardtape/boardtape/blob/main/CHANGELOG.md) lists what changed and the known limitations.
+
+## Install
+
+| Route | For |
+| :--- | :--- |
+| [Home Assistant](https://github.com/Boardtape/home-assistant-app#install) | Home Assistant OS, beside Music Assistant |
+| [Docker Compose](https://github.com/Boardtape/boardtape#docker-compose) | A home server or NAS with Docker |
+| [Docker without Compose](https://github.com/Boardtape/boardtape#docker-without-compose) | Docker, with the container run your own way |
+| [PyPI](https://github.com/Boardtape/boardtape#from-pypi) | A machine without containers, with Python 3.12 or later |
+
+## Repositories
+
+| Repository | Contents | Licence |
+| :--- | :--- | :--- |
+| [`boardtape`](https://github.com/Boardtape/boardtape) | The server, web UI, command line, bookmarklet and plugin SDK | AGPL-3.0-or-later; the SDK is Apache-2.0 |
+| [`home-assistant-app`](https://github.com/Boardtape/home-assistant-app) | The Boardtape app for Home Assistant | AGPL-3.0-or-later |
+| [`docs.boardtape.org`](https://github.com/Boardtape/docs.boardtape.org) | The documentation site | MIT |
+| [`boardtape.org`](https://github.com/Boardtape/boardtape.org) | The website | MIT |
+| [`.github`](https://github.com/Boardtape/.github) | This page, and the community files the other repositories share | MIT |
+
+The Boardtape name and logomark remain project identity marks.
+
+## Help and contributing
+
+- **Questions and ideas:** [Discussions](https://github.com/Boardtape/boardtape/discussions)
+- **Bugs:** [open an issue](https://github.com/Boardtape/boardtape/issues/new/choose)
+- **Security problems:** [report them privately](https://github.com/Boardtape/boardtape/security/advisories/new), never in a public issue
+- **Contributing:** start with the [contributing guide](https://github.com/Boardtape/boardtape/blob/main/CONTRIBUTING.md)
