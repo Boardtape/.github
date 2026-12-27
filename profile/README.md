@@ -9,7 +9,7 @@
   </p>
 </div>
 
-**Boardtape** is an open-source, self-hosted archive for live performances: DJ sets, concerts, festival streams and radio sessions.
+**Boardtape** is an open-source, self-hosted archiver for live performances: DJ sets, concerts, festival streams and radio sessions.
 
 - **Ingest** recordings from YouTube, one at a time or by subscribing to a playlist or channel, or import `.m4a` files that yt-dlp has downloaded.
 - **Add chapters** from the recording itself, a CUE file, or a 1001tracklists page through a bookmarklet, and correct them in the chapter editor.
