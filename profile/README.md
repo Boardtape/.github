@@ -1,4 +1,4 @@
-[![Boardtape: a pixel-art cassette between audio waveforms, above the tagline "Own your live sets. Not nameless MP3s."](https://raw.githubusercontent.com/Boardtape/.github/main/profile/readme-hero.png)](https://boardtape.org)
+[![A pixel-art concert: three musicians on a stage in front of a big screen, with a crowd holding up phones. Below it: "Your favorite rendition was performed live."](https://raw.githubusercontent.com/Boardtape/.github/main/profile/concert.png)](https://boardtape.org)
 
 <div align="center">
   <p>
