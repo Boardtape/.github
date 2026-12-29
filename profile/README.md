@@ -25,9 +25,9 @@
 | Route | For |
 | :--- | :--- |
 | [Home Assistant](https://github.com/Boardtape/home-assistant-app#install) | Home Assistant OS, beside Music Assistant |
-| [Docker Compose](https://github.com/Boardtape/boardtape#docker-compose) | A home server or NAS with Docker |
-| [Docker without Compose](https://github.com/Boardtape/boardtape#docker-without-compose) | Docker, with the container run your own way |
-| [PyPI](https://github.com/Boardtape/boardtape#from-pypi) | A machine without containers, with Python 3.12 or later |
+| [Docker Compose](https://docs.boardtape.org/users/how-to/install-docker-compose/) | A home server or NAS with Docker |
+| [Docker without Compose](https://docs.boardtape.org/users/how-to/install-docker/) | Docker, with the container run your own way |
+| [PyPI](https://docs.boardtape.org/users/how-to/install-pypi/) | A machine without containers, with Python 3.12 or later |
 
 ## Repositories
 
