@@ -1,4 +1,6 @@
-[![The words "Bring the show home." and "A free, open-source archiver for DJ sets, concerts, festival streams, and radio sessions.", beside a pixel-art living room with a turntable and a concert on its screen.](https://raw.githubusercontent.com/Boardtape/.github/main/profile/tagline-card.png)](https://boardtape.org)
+<p align="center">
+  <a href="https://boardtape.org"><img src="https://raw.githubusercontent.com/Boardtape/.github/main/profile/tagline-card.png" alt="The words &quot;Bring the show home.&quot; and &quot;A free, open-source archiver for DJ sets, concerts, festival streams, and radio sessions.&quot;, beside a pixel-art living room with a turntable and a concert on its screen."></a>
+</p>
 
 <div align="center">
   <p>
