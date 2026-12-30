@@ -1,4 +1,4 @@
-[![A pixel-art concert: three musicians on a stage in front of a big screen, with a crowd holding up phones. Below it: "Your favorite rendition was performed live."](https://raw.githubusercontent.com/Boardtape/.github/main/profile/concert.png)](https://boardtape.org)
+[![The words "Bring the show home." and "A free, open-source archiver for DJ sets, concerts, festival streams, and radio sessions.", beside a pixel-art living room with a turntable and a concert on its screen.](https://raw.githubusercontent.com/Boardtape/.github/main/profile/tagline-card.png)](https://boardtape.org)
 
 <div align="center">
   <p>
