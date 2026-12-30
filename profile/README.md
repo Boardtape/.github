@@ -24,22 +24,71 @@
 
 ## Install
 
-| Route | For |
-| :--- | :--- |
-| [Home Assistant](https://github.com/Boardtape/home-assistant-app#install) | Home Assistant OS, beside Music Assistant |
-| [Docker Compose](https://docs.boardtape.org/users/how-to/install-docker-compose/) | A home server or NAS with Docker |
-| [Docker without Compose](https://docs.boardtape.org/users/how-to/install-docker/) | Docker, with the container run your own way |
-| [PyPI](https://docs.boardtape.org/users/how-to/install-pypi/) | A machine without containers, with Python 3.12 or later |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="25%">Route</th>
+      <th align="left" width="1000">For</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td nowrap><a href="https://github.com/Boardtape/home-assistant-app#install">Home Assistant</a></td>
+      <td>Home Assistant OS, beside Music Assistant</td>
+    </tr>
+    <tr>
+      <td nowrap><a href="https://docs.boardtape.org/users/how-to/install-docker-compose/">Docker Compose</a></td>
+      <td>A home server or NAS with Docker</td>
+    </tr>
+    <tr>
+      <td nowrap><a href="https://docs.boardtape.org/users/how-to/install-docker/">Docker without Compose</a></td>
+      <td>Docker, with the container run your own way</td>
+    </tr>
+    <tr>
+      <td nowrap><a href="https://docs.boardtape.org/users/how-to/install-pypi/">PyPI</a></td>
+      <td>A machine without containers, with Python 3.12 or later</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Repositories
 
-| Repository | Contents | Licence |
-| :--- | :--- | :--- |
-| [`boardtape`](https://github.com/Boardtape/boardtape) | The server, web UI, command line, bookmarklet and plugin SDK | AGPL-3.0-or-later; the SDK is Apache-2.0 |
-| [`home-assistant-app`](https://github.com/Boardtape/home-assistant-app) | The Boardtape app for Home Assistant | AGPL-3.0-or-later |
-| [`docs.boardtape.org`](https://github.com/Boardtape/docs.boardtape.org) | The documentation site | MIT |
-| [`boardtape.org`](https://github.com/Boardtape/boardtape.org) | The website | MIT |
-| [`.github`](https://github.com/Boardtape/.github) | This page, and the community files the other repositories share | MIT |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="25%">Repository</th>
+      <th align="left" width="42%">Contents</th>
+      <th align="left" width="1000">Licence</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/Boardtape/boardtape"><code>boardtape</code></a></td>
+      <td>The server, web UI, command line, bookmarklet and plugin SDK</td>
+      <td>AGPL-3.0-or-later; the SDK is Apache-2.0</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Boardtape/home-assistant-app"><code>home-assistant-app</code></a></td>
+      <td>The Boardtape app for Home Assistant</td>
+      <td>AGPL-3.0-or-later</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Boardtape/docs.boardtape.org"><code>docs.boardtape.org</code></a></td>
+      <td>The documentation site</td>
+      <td>MIT</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Boardtape/boardtape.org"><code>boardtape.org</code></a></td>
+      <td>The website</td>
+      <td>MIT</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Boardtape/.github"><code>.github</code></a></td>
+      <td>This page, and the community files the other repositories share</td>
+      <td>MIT</td>
+    </tr>
+  </tbody>
+</table>
 
 The Boardtape name and logomark remain project identity marks.
 
